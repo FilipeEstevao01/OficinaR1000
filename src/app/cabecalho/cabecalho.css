@@ -1,12 +1,15 @@
 
 .cabecalho {
-  background-color: #24571e;
+  background-color: #e90a0a;
   color: white;
   padding: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
+
+
 
 .cabecalho h1 {
   margin: 0;
@@ -20,4 +23,21 @@
 .cabecalho a {
   color: white;
   text-decoration: none;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+.moto-logo {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+}
+
+.moto-emoji {
+  font-size: 50px;
+  
 }
