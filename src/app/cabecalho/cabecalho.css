@@ -1,0 +1,23 @@
+
+.cabecalho {
+  background-color: #24571e;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cabecalho h1 {
+  margin: 0;
+}
+
+.cabecalho nav {
+  display: flex;
+  gap: 20px;
+}
+
+.cabecalho a {
+  color: white;
+  text-decoration: none;
+}
